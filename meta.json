@@ -1,0 +1,61 @@
+{
+ "fuente": "GTAVIMap day_v3 (Rockstar map imagery), extraida 14.12.2026",
+ "minzoom": 8,
+ "maxzoom": 17,
+ "tileSize": 256,
+ "baseTile": [
+  127,
+  127
+ ],
+ "mundo": {
+  "left": -15872,
+  "top": 13312,
+  "size": 24576,
+  "nota": "px global en zoom z = (x - left) / size * 256 * 2^(z-8); py = (top - y) / size * 256 * 2^(z-8)"
+ },
+ "fondo": "#549cb4",
+ "porZoom": {
+  "8": {
+   "archivos": 1,
+   "MB": 0.0
+  },
+  "9": {
+   "archivos": 4,
+   "MB": 0.1
+  },
+  "10": {
+   "archivos": 12,
+   "MB": 0.3
+  },
+  "11": {
+   "archivos": 36,
+   "MB": 0.9
+  },
+  "12": {
+   "archivos": 111,
+   "MB": 2.6
+  },
+  "13": {
+   "archivos": 390,
+   "MB": 6.0
+  },
+  "14": {
+   "archivos": 1401,
+   "MB": 14.6
+  },
+  "15": {
+   "archivos": 4822,
+   "MB": 34.2
+  },
+  "16": {
+   "archivos": 16131,
+   "MB": 77.2
+  },
+  "17": {
+   "archivos": 54938,
+   "MB": 173.1
+  }
+ },
+ "totalMB": 308.9,
+ "totalArchivos": 77846
+}
